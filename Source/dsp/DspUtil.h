@@ -6,6 +6,7 @@
 
 namespace shem
 {
+constexpr double kPiD  = 3.14159265358979323846;
 constexpr float kPi    = 3.14159265358979f;
 constexpr float kTwoPi = 6.28318530717959f;
 
@@ -91,31 +92,31 @@ struct Biquad
     }
     void lowShelf (double f, double fs, double gainDb, double S = 0.8)
     {
-        double A = std::pow (10.0, gainDb / 40.0), w = 2 * M_PI * f / fs, c = std::cos (w), s = std::sin (w);
+        double A = std::pow (10.0, gainDb / 40.0), w = 2 * shem::kPiD * f / fs, c = std::cos (w), s = std::sin (w);
         double al = s / 2 * std::sqrt ((A + 1 / A) * (1 / S - 1) + 2), sa = 2 * std::sqrt (A) * al;
         setNorm (A * ((A + 1) - (A - 1) * c + sa), 2 * A * ((A - 1) - (A + 1) * c), A * ((A + 1) - (A - 1) * c - sa),
                  (A + 1) + (A - 1) * c + sa, -2 * ((A - 1) + (A + 1) * c), (A + 1) + (A - 1) * c - sa);
     }
     void highShelf (double f, double fs, double gainDb, double S = 0.8)
     {
-        double A = std::pow (10.0, gainDb / 40.0), w = 2 * M_PI * f / fs, c = std::cos (w), s = std::sin (w);
+        double A = std::pow (10.0, gainDb / 40.0), w = 2 * shem::kPiD * f / fs, c = std::cos (w), s = std::sin (w);
         double al = s / 2 * std::sqrt ((A + 1 / A) * (1 / S - 1) + 2), sa = 2 * std::sqrt (A) * al;
         setNorm (A * ((A + 1) + (A - 1) * c + sa), -2 * A * ((A - 1) + (A + 1) * c), A * ((A + 1) + (A - 1) * c - sa),
                  (A + 1) - (A - 1) * c + sa, 2 * ((A - 1) - (A + 1) * c), (A + 1) - (A - 1) * c - sa);
     }
     void peak (double f, double fs, double gainDb, double Q)
     {
-        double A = std::pow (10.0, gainDb / 40.0), w = 2 * M_PI * f / fs, c = std::cos (w), al = std::sin (w) / (2 * Q);
+        double A = std::pow (10.0, gainDb / 40.0), w = 2 * shem::kPiD * f / fs, c = std::cos (w), al = std::sin (w) / (2 * Q);
         setNorm (1 + al * A, -2 * c, 1 - al * A, 1 + al / A, -2 * c, 1 - al / A);
     }
     void lowPass (double f, double fs, double Q)
     {
-        double w = 2 * M_PI * f / fs, c = std::cos (w), al = std::sin (w) / (2 * Q);
+        double w = 2 * shem::kPiD * f / fs, c = std::cos (w), al = std::sin (w) / (2 * Q);
         setNorm ((1 - c) / 2, 1 - c, (1 - c) / 2, 1 + al, -2 * c, 1 - al);
     }
     void highPass (double f, double fs, double Q)
     {
-        double w = 2 * M_PI * f / fs, c = std::cos (w), al = std::sin (w) / (2 * Q);
+        double w = 2 * shem::kPiD * f / fs, c = std::cos (w), al = std::sin (w) / (2 * Q);
         setNorm ((1 + c) / 2, -(1 + c), (1 + c) / 2, 1 + al, -2 * c, 1 - al);
     }
 };

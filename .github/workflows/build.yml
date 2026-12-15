@@ -10,11 +10,11 @@ jobs:
       matrix:
         include:
           - { os: windows-latest, name: windows }
-          - { os: macos-14,       name: macos-universal }   # Apple Silicon runner, builds arm64 + x86_64
+          - { os: macos-15,       name: macos-universal }   # Apple Silicon runner, builds arm64 + x86_64
           - { os: ubuntu-22.04,   name: linux }
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Linux dependencies
         if: runner.os == 'Linux'
@@ -55,7 +55,7 @@ jobs:
           auval -strict -v aumu Shs1 Shem
           lipo -info ~/Library/Audio/Plug-Ins/Components/SHEMSINT.component/Contents/MacOS/SHEMSINT
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         with:
           name: SHEMSINT-${{ matrix.name }}
           path: |

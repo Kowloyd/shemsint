@@ -88,9 +88,9 @@ private:
                     double a = partial (t, n);
                     if (a == 0.0) continue;
                     // gentle Lanczos sigma to avoid Gibbs ringing at the top of each mip level
-                    double x = M_PI * n / (maxH + 1), sigma = std::sin (x) / x;
+                    double x = shem::kPiD * n / (maxH + 1), sigma = std::sin (x) / x;
                     for (int i = 0; i < kSize; ++i)
-                        tmp[i] += a * sigma * std::sin (2.0 * M_PI * n * i / kSize);
+                        tmp[i] += a * sigma * std::sin (2.0 * shem::kPiD * n * i / kSize);
                 }
                 if (l == 0)
                 {

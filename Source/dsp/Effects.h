@@ -118,7 +118,7 @@ public:
         for (int i = 0; i < N; ++i)
         {
             double m = i - (N - 1) / 2.0;
-            double sinc = (m == 0) ? 2 * fc * 0.5 : std::sin (2 * M_PI * fc * 0.5 * m) / (M_PI * m);
+            double sinc = (m == 0) ? 2 * fc * 0.5 : std::sin (2 * shem::kPiD * fc * 0.5 * m) / (shem::kPiD * m);
             double w = bessel0 (beta * std::sqrt (1 - (2 * m / (N - 1)) * (2 * m / (N - 1)))) / bessel0 (beta);
             h[i] = (float) (sinc * w); sum += h[i];
         }

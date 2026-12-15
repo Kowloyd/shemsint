@@ -1,0 +1,29 @@
+1. Arpeggiator locked to host grid (128 BPM, playing)
+  [PASS] steps: 18 (expected 18)
+  [PASS] max timing error vs host grid: 0.00 samples
+2. Tempo change during playback (128 -> 90 BPM)
+  [PASS] max error after tempo change: 0.33 samples
+3. Loop / relocate (ppq jumps 8 -> 0), start/stop/restart
+  [PASS] no hanging MIDI notes after loop/stop/restart (ons 38)
+  [PASS] voices after release: 0
+4. Arp switched off while sounding
+  [PASS] arp-off releases its notes downstream
+5. Free-running arp (transport stopped) starts on the key
+  [PASS] first arp note at sample 885 (key at 885)
+6. Stuck-note storm (all voice modes, sustain pedal, random overlap)
+  [PASS] mode 0: active voices after all notes released: 0
+  [PASS] mode 1: active voices after all notes released: 0
+  [PASS] mode 2: active voices after all notes released: 0
+  [PASS] mode 3: active voices after all notes released: 0
+7. MIDI channel filter (MIDI Ch = 2)
+  [PASS] ch1 ignored (0 voices), ch2 played (1 voice)
+8. MIDI out modes
+  [PASS] Off: nothing sent (0 msgs)
+  [PASS] Arp: 5 arp notes, 0 other msgs
+  [PASS] Thru+Arp: 5 arp notes, 2 thru msgs (input note replaced by arp)
+9. Pitch bend, mod wheel, velocity reach the voice
+  [PASS] velocity response: vel30 0.168 < vel127 0.297
+10. Tempo-synced LFO follows host position (LFO1 square, 1/4)
+  [PASS] 13 edges, max offset to beat grid 0.0 samples (control-rate resolution 64)
+
+TOTAL FAILURES: 0

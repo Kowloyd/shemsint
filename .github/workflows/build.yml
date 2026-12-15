@@ -1,0 +1,64 @@
+# SHEMSINT – fiftyONE³ : cross-platform CI (Windows / macOS Universal / Linux)
+# Builds VST3 (+ AU on macOS, + Standalone everywhere), runs the engine tests, pluginval and auval.
+name: build
+on: [push, pull_request, workflow_dispatch]
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: windows-latest, name: windows }
+          - { os: macos-14,       name: macos-universal }   # Apple Silicon runner, builds arm64 + x86_64
+          - { os: ubuntu-22.04,   name: linux }
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Linux dependencies
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libasound2-dev libjack-jackd2-dev libfreetype-dev libfontconfig1-dev \
+            libx11-dev libxcomposite-dev libxcursor-dev libxext-dev libxinerama-dev libxrandr-dev \
+            libxrender-dev libgl1-mesa-dev xvfb ninja-build
+
+      - name: Configure
+        run: cmake -B build -DCMAKE_BUILD_TYPE=Release
+
+      - name: Build
+        run: cmake --build build --config Release --parallel
+
+      - name: Engine tests (DSP, MIDI, sync, MIDI Learn)
+        run: ctest --test-dir build -C Release --output-on-failure
+
+      - name: pluginval (VST3, strictness 10)
+        shell: bash
+        run: |
+          case "${{ runner.os }}" in
+            Windows) URL=pluginval_Windows.zip; BIN=./pluginval.exe; PLUG="build/SHEMSINT_artefacts/Release/VST3/SHEMSINT.vst3";;
+            macOS)   URL=pluginval_macOS.zip;   BIN=./pluginval.app/Contents/MacOS/pluginval; PLUG="build/SHEMSINT_artefacts/Release/VST3/SHEMSINT.vst3";;
+            Linux)   URL=pluginval_Linux.zip;   BIN="xvfb-run -a ./pluginval"; PLUG="build/SHEMSINT_artefacts/Release/VST3/SHEMSINT.vst3";;
+          esac
+          curl -sL -o pv.zip "https://github.com/Tracktion/pluginval/releases/latest/download/$URL"
+          unzip -q pv.zip
+          $BIN --strictness-level 10 --validate-in-process --validate "$PLUG"
+
+      - name: auval (Audio Unit, macOS)
+        if: runner.os == 'macOS'
+        run: |
+          mkdir -p ~/Library/Audio/Plug-Ins/Components
+          cp -R build/SHEMSINT_artefacts/Release/AU/SHEMSINT.component ~/Library/Audio/Plug-Ins/Components/
+          killall -9 AudioComponentRegistrar || true
+          auval -a | grep -i shem || true
+          auval -strict -v aumu Shs1 Shem
+          lipo -info ~/Library/Audio/Plug-Ins/Components/SHEMSINT.component/Contents/MacOS/SHEMSINT
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SHEMSINT-${{ matrix.name }}
+          path: |
+            build/SHEMSINT_artefacts/Release/VST3
+            build/SHEMSINT_artefacts/Release/AU
+            build/SHEMSINT_artefacts/Release/Standalone

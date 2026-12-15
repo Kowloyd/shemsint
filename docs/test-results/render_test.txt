@@ -1,0 +1,101 @@
+  0 Steiner Sub            Bass     peak 0.475  rms  -27.5 dB 
+  1 Moog Ladder Bass       Bass     peak 0.611  rms  -20.9 dB 
+  2 ASM Acid               Bass     peak 0.510  rms  -19.8 dB 
+  3 Rubber Pulse           Bass     peak 0.495  rms  -20.8 dB 
+  4 3340 Sync Bass         Bass     peak 0.510  rms  -19.0 dB 
+  5 Fat Unison Bass        Bass     peak 0.500  rms  -20.1 dB 
+  6 Sine Sub 808           Bass     peak 0.462  rms  -17.1 dB 
+  7 Folded Growl           Bass     peak 0.493  rms  -18.6 dB 
+  8 Reese Drift            Bass     peak 0.507  rms  -18.2 dB 
+  9 Pluck Bass Juno        Bass     peak 0.480  rms  -28.6 dB 
+ 10 Digital Noise Bass     Bass     peak 0.497  rms  -24.7 dB 
+ 11 Wobble Ladder          Bass     peak 0.498  rms  -20.3 dB 
+ 12 Ring Metal Bass        Bass     peak 0.498  rms  -20.8 dB 
+ 13 Tube Pick Bass         Bass     peak 0.497  rms  -20.7 dB 
+ 14 Minimoog Lead          Lead     peak 0.524  rms  -15.7 dB 
+ 15 Steiner Scream         Lead     peak 0.500  rms  -18.0 dB 
+ 16 Sync Lead 3340         Lead     peak 0.515  rms  -15.8 dB 
+ 17 Square Hollow          Lead     peak 0.553  rms  -15.9 dB 
+ 18 Fold Lead              Lead     peak 0.554  rms  -14.7 dB 
+ 19 FM Bite                Lead     peak 0.581  rms  -12.6 dB 
+ 20 Unison Saw Lead        Lead     peak 0.549  rms  -20.2 dB 
+ 21 Shark Tooth Solo       Lead     peak 0.500  rms  -18.7 dB 
+ 22 Tube Overdrive Lead    Lead     peak 0.500  rms  -16.5 dB 
+ 23 Formant Voice Lead     Lead     peak 0.567  rms  -21.7 dB 
+ 24 X-Mod Chaos Lead       Lead     peak 0.584  rms  -15.5 dB 
+ 25 Pulse Width Solo       Lead     peak 0.544  rms  -15.4 dB 
+ 26 Chiptune Lead          Lead     peak 0.500  rms  -19.3 dB 
+ 27 Wavetable Lead         Lead     peak 0.589  rms  -17.1 dB 
+ 28 Juno Strings Pad       Pad      peak 0.509  rms  -21.7 dB 
+ 29 Warm Analog Pad        Pad      peak 0.511  rms  -21.0 dB 
+ 30 PWM Choir Pad          Pad      peak 0.521  rms  -19.1 dB 
+ 31 Glass Additive Pad     Pad      peak 0.538  rms  -20.8 dB 
+ 32 Steiner Sweep Pad      Pad      peak 0.516  rms  -20.6 dB 
+ 33 Dark Brown Noise Pad   Pad      peak 0.429  rms  -21.3 dB 
+ 34 Vowel Pad              Pad      peak 0.610  rms  -19.4 dB 
+ 35 Evolving Wavetable     Pad      peak 0.556  rms  -18.8 dB 
+ 36 Comb Shimmer Pad       Pad      peak 0.306  rms  -25.6 dB 
+ 37 Unison Supersaw Pad    Pad      peak 0.517  rms  -19.9 dB 
+ 38 Moog Swell             Pad      peak 0.464  rms  -22.0 dB 
+ 39 Looping Pulse Pad      Pad      peak 0.477  rms  -20.6 dB 
+ 40 Ice Bell Pad           Pad      peak 0.485  rms  -20.0 dB 
+ 41 Tape Choir             Pad      peak 0.480  rms  -21.5 dB 
+ 42 Juno Poly Brass Keys   Keys     peak 0.578  rms  -22.1 dB 
+ 43 Analog E-Piano         Keys     peak 0.471  rms  -23.5 dB 
+ 44 Organ Drawbar          Keys     peak 0.604  rms  -16.2 dB 
+ 45 Clav Pulse             Keys     peak 0.728  rms  -24.8 dB 
+ 46 Poly Sync Keys         Keys     peak 0.587  rms  -22.3 dB 
+ 47 Hollow Clarinet        Keys     peak 0.557  rms  -17.7 dB 
+ 48 Velvet Keys            Keys     peak 0.557  rms  -22.2 dB 
+ 49 Bell Ring Keys         Keys     peak 0.519  rms  -24.4 dB 
+ 50 Steiner Stab           Keys     peak 0.540  rms  -34.6 dB 
+ 51 Wurly Tube             Keys     peak 0.576  rms  -23.2 dB 
+ 52 Harpsi Pulse           Keys     peak 0.633  rms  -31.2 dB 
+ 53 Gate Organ Perc        Keys     peak 0.599  rms  -15.3 dB 
+ 54 Juno Pluck             Pluck    peak 0.516  rms  -31.6 dB 
+ 55 Comb Harp              Pluck    peak 0.313  rms  -31.2 dB 
+ 56 Ladder Blip            Pluck    peak 0.438  rms  -33.5 dB 
+ 57 Glass Pluck            Pluck    peak 0.436  rms  -29.8 dB 
+ 58 Fold Pluck             Pluck    peak 0.563  rms  -29.5 dB 
+ 59 Steiner Pick           Pluck    peak 0.547  rms  -31.5 dB 
+ 60 Koto FM                Pluck    peak 0.457  rms  -26.6 dB 
+ 61 Mallet Tri             Pluck    peak 0.571  rms  -29.3 dB 
+ 62 Digital Pluck          Pluck    peak 0.390  rms  -35.6 dB 
+ 63 Tube Pluck             Pluck    peak 0.625  rms  -26.5 dB 
+ 64 Poly Brass             Brass    peak 0.455  rms  -20.5 dB 
+ 65 Moog Horns             Brass    peak 0.640  rms  -18.5 dB 
+ 66 Steiner Brass          Brass    peak 0.483  rms  -19.1 dB 
+ 67 Sync Brass             Brass    peak 0.523  rms  -20.6 dB 
+ 68 Brass Swell            Brass    peak 0.482  rms  -21.6 dB 
+ 69 Trumpet Solo           Brass    peak 0.575  rms  -17.1 dB 
+ 70 Buzz Wavetable Brass   Brass    peak 0.571  rms  -19.9 dB 
+ 71 Tuba Low               Brass    peak 0.479  rms  -19.7 dB 
+ 72 Solina Strings         Strings  peak 0.533  rms  -20.7 dB 
+ 73 Juno String Ens        Strings  peak 0.563  rms  -21.5 dB 
+ 74 Cello Section          Strings  peak 0.573  rms  -19.4 dB 
+ 75 Pizzicato              Strings  peak 0.478  rms  -34.2 dB 
+ 76 Bowed Formant          Strings  peak 0.515  rms  -17.8 dB 
+ 77 Dark Strings           Strings  peak 0.486  rms  -19.4 dB 
+ 78 High Strings           Strings  peak 0.523  rms  -20.5 dB 
+ 79 Stack Strings          Strings  peak 0.624  rms  -18.6 dB 
+ 80 Juno Arp Up            Arp      peak 0.317  rms  -26.1 dB 
+ 81 Arp UpDown Ladder      Arp      peak 0.395  rms  -27.8 dB 
+ 82 Arp Random Glass       Arp      peak 0.326  rms  -25.1 dB 
+ 83 Arp Converge Pluck     Arp      peak 0.285  rms  -30.4 dB 
+ 84 Arp Chord Stab         Arp      peak 0.615  rms  -21.2 dB 
+ 85 Arp Swing Bass         Arp      peak 0.630  rms  -19.2 dB 
+ 86 Arp Triplet Bells      Arp      peak 0.259  rms  -25.6 dB 
+ 87 Arp Diverge Sync       Arp      peak 0.267  rms  -28.2 dB 
+ 88 Arp Played Order       Arp      peak 0.314  rms  -22.8 dB 
+ 89 Arp 32nd Shimmer       Arp      peak 0.278  rms  -26.0 dB 
+ 90 S&H Robot              FX       peak 0.579  rms  -21.6 dB 
+ 91 Noise Wind             FX       peak 0.278  rms  -26.2 dB 
+ 92 Laser Zap              FX       peak 0.500  rms  -24.3 dB 
+ 93 Siren Rise             FX       peak 0.507  rms  -13.2 dB 
+ 94 Metal Ring FM          FX       peak 0.483  rms  -26.0 dB 
+ 95 Self-Osc Whistle       FX       peak 0.485  rms  -16.6 dB 
+ 96 Comb Drone             FX       peak 0.433  rms  -22.5 dB 
+ 97 Chaos X-Mod            FX       peak 0.505  rms  -19.2 dB 
+ 98 Looping Space Env      FX       peak 0.437  rms  -21.7 dB 
+ 99 Formant Talker         FX       peak 0.610  rms  -20.8 dB 
+problems: 0

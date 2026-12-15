@@ -1,0 +1,133 @@
+=== DENSE INIT PATCH (3 osc + sub + noise at max) ===
+
+== 1 voice  (1 notes)  out peak 0.294
+   osc1                   peak   0.995 (  -0.0 dBFS)  rms   -4.8 dB
+   osc2                   peak   0.995 (  -0.0 dBFS)  rms   -4.8 dB
+   osc3                   peak   0.874 (  -1.2 dBFS)  rms   -5.3 dB
+   mixer sum (pre rail)   peak   1.872 (  +5.4 dBFS)  rms   -3.3 dB
+   mixer out              peak   3.488 ( +10.9 dBFS)  rms   +2.1 dB
+   filter in              peak   3.488 ( +10.9 dBFS)  rms   +2.1 dB
+   filter out             peak   1.516 (  +3.6 dBFS)  rms   -1.3 dB
+   voice out              peak   0.247 ( -12.1 dBFS)  rms  -18.5 dB
+   bus pre-tube           peak   0.205 ( -13.8 dBFS)  rms  -21.5 dB
+   tube out               peak   0.291 ( -10.7 dBFS)  rms  -23.0 dB
+   decimated              peak   0.290 ( -10.8 dBFS)  rms  -23.0 dB
+   chorus out             peak   0.290 ( -10.8 dBFS)  rms  -23.0 dB
+   master                 peak   0.294 ( -10.6 dBFS)  rms  -23.0 dB
+   final out              peak   0.294 ( -10.6 dBFS)  rms  -23.0 dB
+
+== 4 voices  (4 notes)  out peak 0.662
+   osc1                   peak   0.997 (  -0.0 dBFS)  rms   -4.8 dB
+   osc2                   peak   0.997 (  -0.0 dBFS)  rms   -4.8 dB
+   osc3                   peak   0.876 (  -1.1 dBFS)  rms   -5.3 dB
+   mixer sum (pre rail)   peak   1.960 (  +5.8 dBFS)  rms   -3.6 dB
+   mixer out              peak   3.652 ( +11.3 dBFS)  rms   +1.8 dB
+   filter in              peak   3.652 ( +11.3 dBFS)  rms   +1.8 dB
+   filter out             peak   1.631 (  +4.2 dBFS)  rms   -1.5 dB
+   voice out              peak   0.266 ( -11.5 dBFS)  rms  -18.6 dB
+   bus pre-tube           peak   0.622 (  -4.1 dBFS)  rms  -15.5 dB
+   tube out               peak   0.657 (  -3.6 dBFS)  rms  -18.1 dB
+   decimated              peak   0.657 (  -3.6 dBFS)  rms  -18.1 dB
+   chorus out             peak   0.657 (  -3.6 dBFS)  rms  -18.1 dB
+   master                 peak   0.662 (  -3.6 dBFS)  rms  -18.1 dB
+   final out              peak   0.662 (  -3.6 dBFS)  rms  -18.1 dB
+
+== 8 voices (max polyphony)  (8 notes)  out peak 0.626
+   osc1                   peak   0.999 (  -0.0 dBFS)  rms   -4.8 dB
+   osc2                   peak   0.999 (  -0.0 dBFS)  rms   -4.8 dB
+   osc3                   peak   0.878 (  -1.1 dBFS)  rms   -5.3 dB
+   mixer sum (pre rail)   peak   1.959 (  +5.8 dBFS)  rms   -3.6 dB
+   mixer out              peak   3.649 ( +11.2 dBFS)  rms   +1.8 dB
+   filter in              peak   3.649 ( +11.2 dBFS)  rms   +1.8 dB
+   filter out             peak   1.647 (  +4.3 dBFS)  rms   -1.6 dB
+   voice out              peak   0.269 ( -11.4 dBFS)  rms  -18.8 dB
+   bus pre-tube           peak   0.924 (  -0.7 dBFS)  rms  -13.3 dB
+   tube out               peak   0.615 (  -4.2 dBFS)  rms  -16.4 dB
+   decimated              peak   0.614 (  -4.2 dBFS)  rms  -16.4 dB
+   chorus out             peak   0.614 (  -4.2 dBFS)  rms  -16.4 dB
+   master                 peak   0.626 (  -4.1 dBFS)  rms  -16.4 dB
+   final out              peak   0.626 (  -4.1 dBFS)  rms  -16.4 dB
+
+== 8 voices, Steiner res=1  (8 notes)  out peak 0.633
+   osc1                   peak   0.999 (  -0.0 dBFS)  rms   -4.8 dB
+   osc2                   peak   0.999 (  -0.0 dBFS)  rms   -4.8 dB
+   osc3                   peak   0.878 (  -1.1 dBFS)  rms   -5.3 dB
+   mixer sum (pre rail)   peak   1.959 (  +5.8 dBFS)  rms   -3.6 dB
+   mixer out              peak   3.649 ( +11.2 dBFS)  rms   +1.8 dB
+   filter in              peak   3.649 ( +11.2 dBFS)  rms   +1.8 dB
+   filter out             peak   1.837 (  +5.3 dBFS)  rms   -2.4 dB
+   voice out              peak   0.300 ( -10.5 dBFS)  rms  -19.2 dB
+   bus pre-tube           peak   0.942 (  -0.5 dBFS)  rms  -12.5 dB
+   tube out               peak   0.638 (  -3.9 dBFS)  rms  -16.9 dB
+   decimated              peak   0.637 (  -3.9 dBFS)  rms  -16.9 dB
+   chorus out             peak   0.637 (  -3.9 dBFS)  rms  -16.9 dB
+   master                 peak   0.633 (  -4.0 dBFS)  rms  -16.9 dB
+   final out              peak   0.633 (  -4.0 dBFS)  rms  -16.9 dB
+
+== 8 voices, Ladder res=1  (8 notes)  out peak 0.485
+   osc1                   peak   0.999 (  -0.0 dBFS)  rms   -4.8 dB
+   osc2                   peak   0.999 (  -0.0 dBFS)  rms   -4.8 dB
+   osc3                   peak   0.878 (  -1.1 dBFS)  rms   -5.3 dB
+   mixer sum (pre rail)   peak   1.959 (  +5.8 dBFS)  rms   -3.6 dB
+   mixer out              peak   3.649 ( +11.2 dBFS)  rms   +1.8 dB
+   filter in              peak   3.649 ( +11.2 dBFS)  rms   +1.8 dB
+   filter out             peak   1.701 (  +4.6 dBFS)  rms   -3.5 dB
+   voice out              peak   0.278 ( -11.1 dBFS)  rms  -20.5 dB
+   bus pre-tube           peak   0.840 (  -1.5 dBFS)  rms  -14.1 dB
+   tube out               peak   0.485 (  -6.3 dBFS)  rms  -18.0 dB
+   decimated              peak   0.485 (  -6.3 dBFS)  rms  -18.0 dB
+   chorus out             peak   0.485 (  -6.3 dBFS)  rms  -18.0 dB
+   master                 peak   0.485 (  -6.3 dBFS)  rms  -18.0 dB
+   final out              peak   0.485 (  -6.3 dBFS)  rms  -18.0 dB
+
+== 8 voices, Comb res=1  (8 notes)  out peak 0.614
+   osc1                   peak   0.999 (  -0.0 dBFS)  rms   -4.8 dB
+   osc2                   peak   0.999 (  -0.0 dBFS)  rms   -4.8 dB
+   osc3                   peak   0.878 (  -1.1 dBFS)  rms   -5.3 dB
+   mixer sum (pre rail)   peak   1.959 (  +5.8 dBFS)  rms   -3.6 dB
+   mixer out              peak   3.649 ( +11.2 dBFS)  rms   +1.8 dB
+   filter in              peak   3.649 ( +11.2 dBFS)  rms   +1.8 dB
+   filter out             peak   1.670 (  +4.5 dBFS)  rms   -1.5 dB
+   voice out              peak   0.273 ( -11.3 dBFS)  rms  -19.1 dB
+   bus pre-tube           peak   1.121 (  +1.0 dBFS)  rms  -10.3 dB
+   tube out               peak   0.613 (  -4.2 dBFS)  rms  -17.2 dB
+   decimated              peak   0.612 (  -4.3 dBFS)  rms  -17.2 dB
+   chorus out             peak   0.612 (  -4.3 dBFS)  rms  -17.2 dB
+   master                 peak   0.614 (  -4.2 dBFS)  rms  -17.2 dB
+   final out              peak   0.614 (  -4.2 dBFS)  rms  -17.2 dB
+
+== 8 voices, max modulation depth  (8 notes)  out peak 0.697
+   osc1                   peak   1.000 (  -0.0 dBFS)  rms   -4.8 dB
+   osc2                   peak   1.000 (  -0.0 dBFS)  rms   -4.6 dB
+   osc3                   peak   0.878 (  -1.1 dBFS)  rms   -5.3 dB
+   mixer sum (pre rail)   peak   2.367 (  +7.5 dBFS)  rms   -3.1 dB  <-- clipping region
+                            171 samples above 2.16
+   mixer out              peak   4.394 ( +12.9 dBFS)  rms   +2.3 dB
+   filter in              peak   1.400 (  +2.9 dBFS)  rms   +0.3 dB
+   filter out             peak   1.447 (  +3.2 dBFS)  rms   -3.0 dB
+   voice out              peak   0.227 ( -12.9 dBFS)  rms  -19.5 dB
+   bus pre-tube           peak   1.261 (  +2.0 dBFS)  rms  -13.5 dB
+   tube out               peak   0.696 (  -3.1 dBFS)  rms  -18.1 dB
+   decimated              peak   0.694 (  -3.2 dBFS)  rms  -18.2 dB
+   chorus out             peak   0.694 (  -3.2 dBFS)  rms  -18.2 dB
+   master                 peak   0.697 (  -3.1 dBFS)  rms  -18.2 dB
+   final out              peak   0.697 (  -3.1 dBFS)  rms  -18.2 dB
+
+== Unison 8  (1 notes)  out peak 0.730
+   osc1                   peak   0.995 (  -0.0 dBFS)  rms   -4.8 dB
+   osc2                   peak   0.995 (  -0.0 dBFS)  rms   -4.8 dB
+   osc3                   peak   0.874 (  -1.2 dBFS)  rms   -5.3 dB
+   mixer sum (pre rail)   peak   1.956 (  +5.8 dBFS)  rms   -3.3 dB
+   mixer out              peak   3.645 ( +11.2 dBFS)  rms   +2.1 dB
+   filter in              peak   3.645 ( +11.2 dBFS)  rms   +2.1 dB
+   filter out             peak   1.659 (  +4.4 dBFS)  rms   -1.4 dB
+   voice out              peak   0.271 ( -11.3 dBFS)  rms  -18.5 dB
+   bus pre-tube           peak   1.025 (  +0.2 dBFS)  rms  -12.4 dB
+   tube out               peak   0.735 (  -2.7 dBFS)  rms  -15.2 dB
+   decimated              peak   0.732 (  -2.7 dBFS)  rms  -15.2 dB
+   chorus out             peak   0.732 (  -2.7 dBFS)  rms  -15.2 dB
+   master                 peak   0.730 (  -2.7 dBFS)  rms  -15.2 dB
+   final out              peak   0.730 (  -2.7 dBFS)  rms  -15.2 dB
+
+=== ALL 100 PRESETS, 8-note chord, velocity 127 ===
+presets exceeding 0 dBFS with 8 voices @ vel 127: 0 / 100

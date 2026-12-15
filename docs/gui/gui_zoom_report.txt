@@ -1,0 +1,5 @@
+zoom 50 %: editor 898 x 452 OK, snapshot 898 x 452, mouse hit-test 135 / 135 OK
+zoom 75 %: editor 1347 x 678 OK, snapshot 1347 x 678, mouse hit-test 135 / 135 OK
+zoom 100 %: editor 1796 x 904 OK, snapshot 1796 x 904, mouse hit-test 135 / 135 OK
+zoom 125 %: editor 2245 x 1130 OK, snapshot 2245 x 1130, mouse hit-test 135 / 135 OK
+zoom 150 %: editor 2694 x 1356 OK, snapshot 2694 x 1356, mouse hit-test 135 / 135 OK

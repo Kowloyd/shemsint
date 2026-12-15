@@ -1,0 +1,156 @@
+=== DENSE INIT PATCH (3 osc + sub + noise at max) ===
+
+== 1 voice  (1 notes)  out peak 0.778
+   osc1                   peak   0.995 (  -0.0 dBFS)  rms   -4.8 dB
+   osc2                   peak   0.995 (  -0.0 dBFS)  rms   -4.8 dB
+   osc3                   peak   0.874 (  -1.2 dBFS)  rms   -5.3 dB
+   mixer sum (pre rail)   peak   3.120 (  +9.9 dBFS)  rms   +1.1 dB  <-- clipping region
+                            9802 samples above 2.16
+   mixer out              peak   2.999 (  +9.5 dBFS)  rms   +2.1 dB
+   filter in              peak   2.999 (  +9.5 dBFS)  rms   +2.1 dB
+   filter out             peak   1.516 (  +3.6 dBFS)  rms   -1.3 dB
+   voice out              peak   0.495 (  -6.1 dBFS)  rms  -12.5 dB
+   bus pre-tube           peak   0.409 (  -7.8 dBFS)  rms  -15.5 dB
+   tube out               peak   0.956 (  -0.4 dBFS)  rms  -10.3 dB
+   decimated              peak   0.956 (  -0.4 dBFS)  rms  -10.3 dB
+   chorus out             peak   0.956 (  -0.4 dBFS)  rms  -10.3 dB
+   master                 peak   0.778 (  -2.2 dBFS)  rms  -12.3 dB
+   final out (pre-clip)   peak   0.778 (  -2.2 dBFS)  rms  -12.3 dB
+
+== 4 voices  (4 notes)  out peak 0.918
+   osc1                   peak   0.997 (  -0.0 dBFS)  rms   -4.8 dB
+   osc2                   peak   0.997 (  -0.0 dBFS)  rms   -4.8 dB
+   osc3                   peak   0.876 (  -1.1 dBFS)  rms   -5.3 dB
+   mixer sum (pre rail)   peak   3.267 ( +10.3 dBFS)  rms   +0.8 dB  <-- clipping region
+                            26734 samples above 2.16
+   mixer out              peak   3.011 (  +9.6 dBFS)  rms   +1.8 dB
+   filter in              peak   3.011 (  +9.6 dBFS)  rms   +1.8 dB
+   filter out             peak   1.628 (  +4.2 dBFS)  rms   -1.5 dB
+   voice out              peak   0.532 (  -5.5 dBFS)  rms  -12.6 dB
+   bus pre-tube           peak   1.243 (  +1.9 dBFS)  rms   -9.5 dB
+   tube out               peak   1.116 (  +1.0 dBFS)  rms   -8.8 dB
+   decimated              peak   1.116 (  +1.0 dBFS)  rms   -8.8 dB
+   chorus out             peak   1.116 (  +1.0 dBFS)  rms   -8.8 dB
+   master                 peak   0.918 (  -0.7 dBFS)  rms  -10.7 dB
+   final out (pre-clip)   peak   0.918 (  -0.7 dBFS)  rms  -10.7 dB
+
+== 8 voices (max polyphony)  (8 notes)  out peak 0.953
+   osc1                   peak   0.999 (  -0.0 dBFS)  rms   -4.8 dB
+   osc2                   peak   0.999 (  -0.0 dBFS)  rms   -4.8 dB
+   osc3                   peak   0.878 (  -1.1 dBFS)  rms   -5.3 dB
+   mixer sum (pre rail)   peak   3.264 ( +10.3 dBFS)  rms   +0.8 dB  <-- clipping region
+                            54751 samples above 2.16
+   mixer out              peak   3.011 (  +9.6 dBFS)  rms   +1.8 dB
+   filter in              peak   3.011 (  +9.6 dBFS)  rms   +1.8 dB
+   filter out             peak   1.644 (  +4.3 dBFS)  rms   -1.6 dB
+   voice out              peak   0.537 (  -5.4 dBFS)  rms  -12.7 dB
+   bus pre-tube           peak   1.849 (  +5.3 dBFS)  rms   -7.3 dB
+   tube out               peak   1.160 (  +1.3 dBFS)  rms   -8.3 dB
+   decimated              peak   1.160 (  +1.3 dBFS)  rms   -8.3 dB
+   chorus out             peak   1.160 (  +1.3 dBFS)  rms   -8.3 dB
+   master                 peak   0.953 (  -0.4 dBFS)  rms  -10.2 dB
+   final out (pre-clip)   peak   0.953 (  -0.4 dBFS)  rms  -10.2 dB
+
+== 8 voices, Steiner res=1  (8 notes)  out peak 0.890
+   osc1                   peak   0.999 (  -0.0 dBFS)  rms   -4.8 dB
+   osc2                   peak   0.999 (  -0.0 dBFS)  rms   -4.8 dB
+   osc3                   peak   0.878 (  -1.1 dBFS)  rms   -5.3 dB
+   mixer sum (pre rail)   peak   3.264 ( +10.3 dBFS)  rms   +0.8 dB  <-- clipping region
+                            54751 samples above 2.16
+   mixer out              peak   3.011 (  +9.6 dBFS)  rms   +1.8 dB
+   filter in              peak   3.011 (  +9.6 dBFS)  rms   +1.8 dB
+   filter out             peak   1.837 (  +5.3 dBFS)  rms   -2.4 dB
+   voice out              peak   0.600 (  -4.4 dBFS)  rms  -13.2 dB
+   bus pre-tube           peak   1.884 (  +5.5 dBFS)  rms   -6.5 dB
+   tube out               peak   1.090 (  +0.7 dBFS)  rms   -8.4 dB
+   decimated              peak   1.088 (  +0.7 dBFS)  rms   -8.4 dB
+   chorus out             peak   1.088 (  +0.7 dBFS)  rms   -8.4 dB
+   master                 peak   0.890 (  -1.0 dBFS)  rms  -10.4 dB
+   final out (pre-clip)   peak   0.890 (  -1.0 dBFS)  rms  -10.4 dB
+
+== 8 voices, Ladder res=1  (8 notes)  out peak 0.843
+   osc1                   peak   0.999 (  -0.0 dBFS)  rms   -4.8 dB
+   osc2                   peak   0.999 (  -0.0 dBFS)  rms   -4.8 dB
+   osc3                   peak   0.878 (  -1.1 dBFS)  rms   -5.3 dB
+   mixer sum (pre rail)   peak   3.264 ( +10.3 dBFS)  rms   +0.8 dB  <-- clipping region
+                            54751 samples above 2.16
+   mixer out              peak   3.011 (  +9.6 dBFS)  rms   +1.8 dB
+   filter in              peak   3.011 (  +9.6 dBFS)  rms   +1.8 dB
+   filter out             peak   1.699 (  +4.6 dBFS)  rms   -3.5 dB
+   voice out              peak   0.555 (  -5.1 dBFS)  rms  -14.5 dB
+   bus pre-tube           peak   1.680 (  +4.5 dBFS)  rms   -8.0 dB
+   tube out               peak   1.033 (  +0.3 dBFS)  rms   -8.8 dB
+   decimated              peak   1.032 (  +0.3 dBFS)  rms   -8.8 dB
+   chorus out             peak   1.032 (  +0.3 dBFS)  rms   -8.8 dB
+   master                 peak   0.843 (  -1.5 dBFS)  rms  -10.7 dB
+   final out (pre-clip)   peak   0.843 (  -1.5 dBFS)  rms  -10.7 dB
+
+== 8 voices, Comb res=1  (8 notes)  out peak 0.799
+   osc1                   peak   0.999 (  -0.0 dBFS)  rms   -4.8 dB
+   osc2                   peak   0.999 (  -0.0 dBFS)  rms   -4.8 dB
+   osc3                   peak   0.878 (  -1.1 dBFS)  rms   -5.3 dB
+   mixer sum (pre rail)   peak   3.264 ( +10.3 dBFS)  rms   +0.8 dB  <-- clipping region
+                            54751 samples above 2.16
+   mixer out              peak   3.011 (  +9.6 dBFS)  rms   +1.8 dB
+   filter in              peak   3.011 (  +9.6 dBFS)  rms   +1.8 dB
+   filter out             peak   1.670 (  +4.5 dBFS)  rms   -1.5 dB
+   voice out              peak   0.545 (  -5.3 dBFS)  rms  -13.1 dB
+   bus pre-tube           peak   2.243 (  +7.0 dBFS)  rms   -4.2 dB
+   tube out               peak   0.983 (  -0.1 dBFS)  rms   -8.4 dB
+   decimated              peak   0.983 (  -0.1 dBFS)  rms   -8.4 dB
+   chorus out             peak   0.983 (  -0.1 dBFS)  rms   -8.4 dB
+   master                 peak   0.799 (  -1.9 dBFS)  rms  -10.3 dB
+   final out (pre-clip)   peak   0.799 (  -1.9 dBFS)  rms  -10.3 dB
+
+== 8 voices, max modulation depth  (8 notes)  out peak 0.853
+   osc1                   peak   1.000 (  -0.0 dBFS)  rms   -4.8 dB
+   osc2                   peak   1.000 (  -0.0 dBFS)  rms   -4.6 dB
+   osc3                   peak   0.878 (  -1.1 dBFS)  rms   -5.3 dB
+   mixer sum (pre rail)   peak   3.944 ( +11.9 dBFS)  rms   +1.3 dB  <-- clipping region
+                            75951 samples above 2.16
+   mixer out              peak   3.019 (  +9.6 dBFS)  rms   +2.2 dB
+   filter in              peak   1.400 (  +2.9 dBFS)  rms   +0.2 dB
+   filter out             peak   1.444 (  +3.2 dBFS)  rms   -3.1 dB
+   voice out              peak   0.453 (  -6.9 dBFS)  rms  -13.5 dB
+   bus pre-tube           peak   2.522 (  +8.0 dBFS)  rms   -7.4 dB
+   tube out               peak   1.053 (  +0.4 dBFS)  rms  -10.9 dB
+   decimated              peak   1.053 (  +0.4 dBFS)  rms  -10.9 dB
+   chorus out             peak   1.053 (  +0.4 dBFS)  rms  -10.9 dB
+   master                 peak   0.853 (  -1.4 dBFS)  rms  -12.8 dB
+   final out (pre-clip)   peak   0.853 (  -1.4 dBFS)  rms  -12.8 dB
+
+== Unison 8  (1 notes)  out peak 0.896
+   osc1                   peak   0.995 (  -0.0 dBFS)  rms   -4.8 dB
+   osc2                   peak   0.995 (  -0.0 dBFS)  rms   -4.8 dB
+   osc3                   peak   0.874 (  -1.2 dBFS)  rms   -5.3 dB
+   mixer sum (pre rail)   peak   3.260 ( +10.3 dBFS)  rms   +1.1 dB  <-- clipping region
+                            73109 samples above 2.16
+   mixer out              peak   3.010 (  +9.6 dBFS)  rms   +2.0 dB
+   filter in              peak   3.010 (  +9.6 dBFS)  rms   +2.0 dB
+   filter out             peak   1.656 (  +4.4 dBFS)  rms   -1.4 dB
+   voice out              peak   0.541 (  -5.3 dBFS)  rms  -12.5 dB
+   bus pre-tube           peak   2.049 (  +6.2 dBFS)  rms   -6.4 dB
+   tube out               peak   1.093 (  +0.8 dBFS)  rms   -7.8 dB
+   decimated              peak   1.093 (  +0.8 dBFS)  rms   -7.8 dB
+   chorus out             peak   1.093 (  +0.8 dBFS)  rms   -7.8 dB
+   master                 peak   0.896 (  -1.0 dBFS)  rms   -9.7 dB
+   final out (pre-clip)   peak   0.896 (  -1.0 dBFS)  rms   -9.7 dB
+
+=== ALL 100 PRESETS, 8-note chord, velocity 127 ===
+ 36 Comb Shimmer Pad       peak 1.099  final-stage samples above knee: 104
+ 38 Moog Swell             peak 0.961  final-stage samples above knee: 1
+ 49 Bell Ring Keys         peak 0.972  final-stage samples above knee: 5
+ 56 Ladder Blip            peak 1.024  final-stage samples above knee: 25
+ 57 Glass Pluck            peak 1.056  final-stage samples above knee: 19
+ 59 Steiner Pick           peak 1.015  final-stage samples above knee: 3
+ 60 Koto FM                peak 1.029  final-stage samples above knee: 55
+ 80 Juno Arp Up            peak 0.993  final-stage samples above knee: 10
+ 81 Arp UpDown Ladder      peak 1.063  final-stage samples above knee: 13
+ 82 Arp Random Glass       peak 1.142  final-stage samples above knee: 70
+ 83 Arp Converge Pluck     peak 1.081  final-stage samples above knee: 24
+ 86 Arp Triplet Bells      peak 1.188  final-stage samples above knee: 403
+ 87 Arp Diverge Sync       peak 1.138  final-stage samples above knee: 9
+ 88 Arp Played Order       peak 0.966  final-stage samples above knee: 3
+ 89 Arp 32nd Shimmer       peak 1.134  final-stage samples above knee: 82
+ 91 Noise Wind             peak 0.989  final-stage samples above knee: 8
+presets reaching the output clipper with 8 voices: 16 / 100

@@ -1,0 +1,53 @@
+1. Scan
+  [PASS] VST3 scanned: SHEMSINT 1.1.0 instrument=1
+2. Instantiate & layout
+  [PASS] instance created 
+  [PASS] stereo out, no audio input
+  [PASS] accepts + produces MIDI
+  [PASS] 100 programs, #0 = Bass - Steiner Sub
+  [PASS] parameters exposed: 2217
+3. Prepare / process at several rates and block sizes
+  [PASS] 44100 Hz / 32: peak 0.601
+  [PASS] 44100 Hz / 256: peak 0.649
+  [PASS] 44100 Hz / 1024: peak 0.649
+  [PASS] 44100 Hz / 4096: peak 0.649
+  [PASS] 48000 Hz / 32: peak 0.587
+  [PASS] 48000 Hz / 256: peak 0.640
+  [PASS] 48000 Hz / 1024: peak 0.640
+  [PASS] 48000 Hz / 4096: peak 0.640
+  [PASS] 96000 Hz / 32: peak 0.320
+  [PASS] 96000 Hz / 256: peak 0.554
+  [PASS] 96000 Hz / 1024: peak 0.554
+  [PASS] 96000 Hz / 4096: peak 0.554
+4. All 100 programs: load, play chord, level
+  [PASS] all programs sound, no NaN, none reaches 0 dBFS with 8 voices @127 (max peak 0.995)
+5. MIDI out: thru + arpeggiator notes, synced to host
+  [PASS] arp notes at 1/16, 120 BPM over 1.0 s (expected 8): 8
+  [PASS] CC passed thru
+  [PASS] every arp note-on has a note-off (8)
+6. Automation (host parameter changes reach the DSP)
+  [PASS] found 'VCF Cutoff' and 'Master Volume'
+  [PASS] VCA Level automation: 0.485 -> 0.0003
+     plugin-side mst_vol = 0.0
+  [PASS] Master automation: 0.593 -> 0.0000 (param now -inf dB)
+  [PASS] text<->value: '899 Hz', '1.50 k' -> 1.50 k
+7. State save / restore (sound, MIDI map, zoom), program-change robustness
+  [PASS] edited parameter restored in a new instance (0.770)
+  [PASS] current program restored (30)
+  [PASS] host re-selecting the same program does not wipe the restored edit
+  [PASS] selecting another program loads it
+  [PASS] duplicated instance is independent (instance B silent while A plays)
+8. Bypass / reset
+  [PASS] bypassed output is silent
+  [PASS] no hanging voice after bypass (tail 0.000052, peak after 0.122)
+  [PASS] reset() accepted
+9. Editor: open; zoom 50-150 % (rendered + hit-tested inside the plugin)
+  [PASS] editor created, size 1796 x 904
+  [PASS] zoom 50 %: editor 898 x 452 OK, snapshot 898 x 452, mouse hit-test 135 / 135 OK
+  [PASS] zoom 75 %: editor 1347 x 678 OK, snapshot 1347 x 678, mouse hit-test 135 / 135 OK
+  [PASS] zoom 100 %: editor 1796 x 904 OK, snapshot 1796 x 904, mouse hit-test 135 / 135 OK
+  [PASS] zoom 125 %: editor 2245 x 1130 OK, snapshot 2245 x 1130, mouse hit-test 135 / 135 OK
+  [PASS] zoom 150 %: editor 2694 x 1356 OK, snapshot 2694 x 1356, mouse hit-test 135 / 135 OK
+  [PASS] zoom + MIDI map stored in plugin state (uiScale=1.0)
+
+RESULT: 41 passed, 0 failed

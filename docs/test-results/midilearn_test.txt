@@ -1,0 +1,12 @@
+MIDI Learn
+  [PASS] unmapped CC passes through
+  [PASS] CC swallowed while learning
+  [PASS] CC21 learned to Cutoff, learning finished
+  [PASS] mapped CC drives Cutoff (norm 1.0)
+  [PASS] message thread receives 1 change for host automation
+  [PASS] re-learning CC21 moves it to Resonance
+  [PASS] re-learning a parameter frees the old CC
+  [PASS] state round-trip: 22:flt_res;74:mst_vol;
+  [PASS] clear mapping
+  [PASS] channel-mode / bank-select CCs are never learned
+TOTAL FAILURES: 0

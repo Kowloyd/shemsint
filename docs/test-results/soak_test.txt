@@ -1,0 +1,1 @@
+soak: 20.0 min audio in 107.0 s (11.2x realtime, 1 core), NaN/Inf samples: 0, peak 4.94, samples > 0 dBFS: 366394 (random extreme parameter values allowed)

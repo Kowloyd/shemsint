@@ -85,8 +85,12 @@ Tekst potpuno uklonjen. Novi modul **OUTPUT · MIDI** (sve je povezano sa DSP-om
 - Provjereno stvarnim zvukom kroz VST3: VCA Level, Master, Cutoff tekst↔vrijednost, svi preseti. Prikazana vrijednost = ista funkcija formatiranja koju vidi host.
 - 🟡 Nisam ručno odslušao svaki od 160 parametara pojedinačno.
 
-## 12. Windows ⛔
-Nije bilo moguće izgraditi ni testirati na Windowsu u ovom okruženju. Pripremljeno: CMake projekat + GitHub Actions posao `windows-latest` (VST3 + Standalone + pluginval). **Nije pokrenuto.**
+## 12. Windows ✅ (CI) / 🟡 (DAW)
+Izgrađeno i testirano na GitHub Actions (`windows-latest`, MSVC, Release), run 50096213392:
+build VST3 + Standalone ✅, engine testovi 3/3 ✅, **pluginval strictness 10 ✅**.
+Ispravke za Windows: `M_PI` zamijenjen vlastitom konstantom `shem::kPiD` (MSVC ga ne definiše);
+pluginval se raspakuje Pythonom (Windows runner nema `unzip`).
+🟡 Nije testirano u pravom DAW-u na Windowsu. Gotov plugin: Actions → Artifacts → `SHEMSINT-windows`.
 
 ## 13. Linux ✅
 Izgrađeno: **VST3** i **Standalone** (x86_64, Release). Testovi: vlastiti VST3 host-validator **41/41 PASS**; Standalone pokrenut 12 s bez pada. ⚠ U ovom okruženju nisu postojala zaglavlja ALSA/Xrandr/Xinerama/Xcursor, pa je build napravljen sa tim opcijama isključenim (`JUCE_ALSA=0` …) — Standalone ovdje nema ALSA audio izlaz. Normalan Linux build (CI posao `ubuntu-22.04`) koristi sve opcije.
@@ -101,8 +105,8 @@ Nije izvršena. CI sadrži `auval -strict -v aumu Shs1 Shem`. Kod: `AU_MAIN_TYPE
 **Nije testirano.** Logic Pro nije dostupan u ovom okruženju. Ono što je testirano na Linuxu kroz VST3 host a odnosi se i na Logic scenarije: ponovno otvaranje projekta (stanje + program + MIDI map + zoom), duplirane instance, bypass/reaktivacija, promjena tempa, start/stop, `setCurrentProgram` poslije učitavanja. Logic napomena: Logic ne prima MIDI izlaz iz instrumenta (arp note iz plugina se tamo ne mogu snimiti), ali arp unutar plugina radi.
 
 ## 17. Preostala ograničenja
-1. Windows, macOS, AU, Logic Pro: nisu izgrađeni/testirani (⛔) — sljedeći korak je pokrenuti CI ili build na Macu.
-2. **pluginval nije pokrenut** ovdje (preuzimanje i pokretanje tuđeg izvršnog fajla bilo je blokirano u ovoj sesiji); umjesto njega napisan je vlastiti VST3 validator (`tools/validator`). pluginval je dio CI-ja.
+1. macOS, AU, Logic Pro: nisu izgrađeni/testirani (⛔) — sljedeći korak je macOS CI posao ili build na Macu. Windows nije testiran u DAW-u.
+2. pluginval je pokrenut na GitHub Actions (Linux i Windows, strictness 10): prošao. Na macOS-u još nije pokrenut.
 3. Bez fizičkog MIDI hardvera i bez slušanja (samo mjerenja).
 4. Svaki VST3 instrument u JUCE-u izlaže i 2048 skrivenih „MIDI CC" parametara (način na koji VST3 prima CC) — normalno, ali vidljivo u nekim hostovima.
 5. Tempo-LFO ima rezoluciju kontrolne stope (16 uzoraka na 2× oversamplingu).
@@ -112,7 +116,7 @@ Nije izvršena. CI sadrži `auval -strict -v aumu Shs1 Shem`. Kod: `AU_MAIN_TYPE
 ## Lokacije buildova (ovo okruženje, Linux x86_64)
 - VST3: `~/.vst3/SHEMSINT.vst3` (kopija u paketu: `builds/linux-x86_64/SHEMSINT.vst3/`)
 - Standalone: `/tmp/build/SHEMSINT_artefacts/Release/Standalone/SHEMSINT` (kopija: `builds/linux-x86_64/SHEMSINT-standalone`)
-- Windows / macOS: nema (vidi 12, 14).
+- Windows: GitHub Actions artefakt `SHEMSINT-windows` (vidi 12). macOS: nema (vidi 14).
 
 ## Kako ponoviti testove
 ```

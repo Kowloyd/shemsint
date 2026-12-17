@@ -42,7 +42,8 @@ jobs:
             Linux)   URL=pluginval_Linux.zip;   BIN="xvfb-run -a ./pluginval"; PLUG="build/SHEMSINT_artefacts/Release/VST3/SHEMSINT.vst3";;
           esac
           curl -sL -o pv.zip "https://github.com/Tracktion/pluginval/releases/latest/download/$URL"
-          unzip -q pv.zip
+          python -m zipfile -e pv.zip .      # works on all three runners (Windows has no unzip)
+          chmod +x pluginval pluginval.exe pluginval.app/Contents/MacOS/pluginval 2>/dev/null || true
           $BIN --strictness-level 10 --validate-in-process --validate "$PLUG"
 
       - name: auval (Audio Unit, macOS)
